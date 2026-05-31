@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.omc/
+agent_analysis.json
+agent_output.json
+analysis_result.json
+nul
